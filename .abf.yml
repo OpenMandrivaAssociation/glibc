@@ -8,5 +8,5 @@ sources:
   hardened_malloc-bf37d54.tar.xz: fba0da46d514a5c533c376db50220f0d88617b94
   rpmalloc-b8455bb.tar.xz: 74a10efc52790c3e073e1b03736bc4dcbb03509a
   mesh-fa1542b.tar.xz: 480027390baabc965d53f61dc06245418f78ce32
-  mimalloc-3.7.0.tar.gz: 14f957762c140db59d1ba8c25e3ef7bf7643cc3a
-  mimalloc-2.5.3.tar.gz: 7e24c06ada7c0cb03bcde6e663d3162370fdb0bb
+  mimalloc-3.7.2.tar.gz: 6447fbc22d1e35cf57e3c11398bb3d2d36a09b31
+  mimalloc-2.5.5.tar.gz: c2d5c5fd949be52e417a0f67f3bf331985b89b61
